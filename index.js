@@ -1,9 +1,9 @@
 // do while--
-// let i=6;
-// do{
-//     console.log(i);
-//     i++;
-// }
+let i=6;
+do{
+    console.log(i);
+    i++;
+}
 // while(i<=5);
 // for of loop
 // let fruits = ["apple","banana","mango"];
